@@ -1,19 +1,17 @@
 # Pratyush Patel
 
-Computer science at NYU, minor in mathematics. Interested in quantitative trading, market microstructure and C++ systems.
+I study computer science at NYU with a minor in mathematics. I build C++ trading simulators and study how orders get filled.
 
-## Selected work
+**ICPC Regionals** · High Honor (2025, 2026)
 
-| Project | Focus | Evidence |
-| :--- | :--- | :--- |
-| [Limit order book](https://github.com/Pratzz1202/limit-order-book-simulator) | Matching, queue position and execution modeling | [Historical depth](https://github.com/Pratzz1202/limit-order-book-simulator/blob/main/docs/historical.md) · [32,029 order joins](https://github.com/Pratzz1202/limit-order-book-simulator/blob/main/docs/queues.md) |
-| [Market data dissemination](https://github.com/Pratzz1202/market-data-dissemination-simulator) | Feed recovery, freshness and backpressure | [144 Linux trials](https://github.com/Pratzz1202/market-data-dissemination-simulator/tree/main/docs/linux-recovery) |
+**Indian Mathematical Olympiads** · Qualified through PRMO and competed in the Regional Mathematical Olympiad (RMO).
 
-## Merged upstream contributions
+## Selected projects
 
-| Library | Contribution |
-| :--- | :--- |
-| QuantLib | [SHIR overnight rate index](https://github.com/lballabio/QuantLib/pull/2628) · [NSE clearing holidays](https://github.com/lballabio/QuantLib/pull/2586) |
-| DuckDB | [Optimizer correctness for volatile aggregate and window expressions](https://github.com/duckdb/duckdb/pull/23413) |
+- **[Limit order book and matching engine](https://github.com/Pratzz1202/limit-order-book-simulator)** · Three C++ implementations matched a Python model over 50,000 events. [Historical replay](https://github.com/Pratzz1202/limit-order-book-simulator/blob/main/docs/historical.md) reproduced displayed depth, but a [separate audit](https://github.com/Pratzz1202/limit-order-book-simulator/blob/main/docs/queues.md) found 30 fills that a simple FIFO model could not explain.
+- **[Market data feed simulator](https://github.com/Pratzz1202/market-data-dissemination-simulator)** · In [72 paired TCP tests](https://github.com/Pratzz1202/market-data-dissemination-simulator/blob/main/docs/linux-recovery/README.md), merging updates cut traffic by a median of 54% but left a slow reader with an older book in 60 pairs.
 
-C++ · Python · Linux · Probability & Statistics
+## Merged contributions
+
+- **[DuckDB](https://github.com/duckdb/duckdb/pull/23413)** · Fixed a query optimizer bug that could make two independent calls to `uuid()` return the same value.
+- **[QuantLib](https://github.com/lballabio/QuantLib/pull/2628)** · Implemented Israel’s SHIR overnight rate index and tested its fixing calendar and day-count convention.
